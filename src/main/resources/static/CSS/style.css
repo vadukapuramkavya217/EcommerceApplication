@@ -1,0 +1,193 @@
+/* nav bar css */
+    .navbar-brand {
+        font-weight: 700;
+        font-size: 1.6rem;
+        
+    }
+
+    .navbar-brand i {
+        font-size: 2rem;
+        margin-right: 10px;
+        
+    }
+
+    .nav-link {
+        font-weight: 500;
+        margin-right: 10px;
+    }
+    .nav-link:hover{
+    	color:rgba(13, 110, 253, 0.976);
+    
+    }
+
+    .nav-link.active {
+        color: #0d6efd !important;
+        font-weight: 600;
+    }
+
+    .btn-admin {
+        font-weight: 600;
+    }
+    
+      .navbar .nav-link {
+        font-weight: 500;
+        padding: 8px 15px;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .active {
+        color: #0d6efd !important;
+    }
+
+    .btn-admin {
+        border-radius: 30px;
+        padding: 6px 15px;
+    }
+
+    .dropdown-menu {
+        border-radius: 12px;
+    }
+    
+  /*   nav bar css ends */
+  
+  /*Carousel css starts  */
+  
+  .carousel-img {
+    height: 65vh;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.carousel-caption {
+    bottom: 40%;
+}
+
+.carousel-caption h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+}
+
+.carousel-caption .btn {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+}
+  
+  /*  Carousel css ends*/
+  
+   /* ===== ABOUT SECTION ===== */
+    .about-section {
+        background-color: #ffffff;
+        padding: 80px 0;
+    }
+
+    .about-image {
+        border-radius: 16px;
+        box-shadow: 0px 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .about-title {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .about-description {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        color: #555;
+    }
+
+    .about-section .btn {
+        padding: 10px 25px;
+        font-weight: 600;
+        border-radius: 30px;
+      
+       
+    }
+    
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .about-title {
+            margin-top: 30px;
+        }
+    }
+    
+    /*Carousel css ends */
+    /*  ========== FOOTER START ========== */
+    .shopease-footer {
+    background-color: black;
+    color: #ffffff;
+    margin-top: 60px;
+}
+
+.shopease-footer p {
+    color: #dddddd;
+    font-size: 14px;
+}
+
+
+/* ===== MARKETPLACE CATEGORY STYLE ===== */
+
+.category-link {
+    text-decoration: none;
+    color: #212121;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Perfect circle like Flipkart */
+.category-icon-wrap {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .15s ease-in-out;
+}
+
+/* Image inside */
+.category-icon-wrap img {
+    width: 65%;
+    height: 65%;
+    object-fit: contain;
+}
+
+/* Category text */
+.category-text {
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 8px;
+    text-align: center;
+    color: #212121;
+}
+
+/* Hover effect – VERY subtle */
+.category-link:hover .category-icon-wrap {
+    border-color:black; /* Flipkart blue */
+}
+
+.category-link:hover .category-text {
+    color: #2874f0;
+}
+
+.carousel-img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+

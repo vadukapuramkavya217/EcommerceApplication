@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+<meta charset="UTF-8">
+<title>Admin Login</title>
+
+<!-- Bootstrap -->
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+	rel="stylesheet">
+
+<!-- Google Font -->
+<link
+	href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+	rel="stylesheet">
+
+<style>
+* {
+	font-family: "Inter", sans-serif;
+}
+
+body {
+	background: linear-gradient(135deg, #e3f0ff, #f5faff, #ffffff);
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+}
+
+.login-wrapper {
+	width: 400px;
+}
+
+.login-card {
+	background: white;
+	padding: 40px 30px;
+	border-radius: 18px;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+	animation: fadeIn 0.6s ease-in-out;
+}
+
+
+keyframes fadeIn {from { opacity:0;
+	transform: translateY(15px);
+}
+
+to {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+}
+.login-title {
+	font-size: 26px;
+	font-weight: 700;
+	color: #0d6efd;
+}
+
+.login-subtitle {
+	color: #6b7280;
+	font-size: 14px;
+}
+
+.form-label {
+	color: #0d6efd;
+	font-weight: 500;
+}
+
+.form-control {
+	background: #f0f6ff;
+	border: 1px solid #bad5ff;
+	color: #0d6efd;
+	height: 48px;
+	border-radius: 10px;
+}
+
+.form-control:focus {
+	border-color: #0d6efd;
+	box-shadow: 0 0 8px rgba(13, 110, 253, 0.4);
+}
+
+.form-control::placeholder {
+	color: #8aa7d9;
+}
+
+.btn-login {
+	height: 48px;
+	border-radius: 10px;
+	background: linear-gradient(135deg, #0d6efd, #3c8bff);
+	border: none;
+	color: white;
+	font-weight: 600;
+	transition: 0.3s ease-in-out;
+}
+
+.btn-login:hover {
+	background: linear-gradient(135deg, #0b5ed7, #257aff);
+	transform: translateY(-2px);
+	box-shadow: 0 8px 18px rgba(13, 110, 253, 0.3);
+}
+
+.error-alert {
+	border-radius: 8px;
+	padding: 8px 12px;
+}
+
+.footer-text {
+	color: #7e7a8e;
+	font-size: 12px;
+	margin-top: 12px;
+}
+</style>
+</head>
+
+<body>
+
+	<div class="login-wrapper">
+
+		<div class="login-card">
+
+			<h3 class="text-center login-title">Admin Login</h3>
+			<p class="text-center login-subtitle mb-4">Sign in to your
+				dashboard</p>
+
+			<form th:action="@{/admin/login}" method="post">
+
+				<div th:if="${error}"
+					class="alert alert-danger text-center error-alert">
+					<small th:text="${error}"></small>
+				</div>
+
+				<div class="mb-3">
+					<label class="form-label">Email Address</label> <input type="email"
+						name="email" class="form-control" placeholder="Enter admin email"
+						required>
+				</div>
+
+				<div class="mb-3">
+					<label class="form-label">Password</label> <input type="password"
+						name="password" class="form-control" placeholder="Enter password"
+						required>
+				</div>
+
+
+
+				<button class="btn btn-login w-100 mt-2">Login</button>
+
+			</form>
+
+			<p class="text-center footer-text mt-3">© 2025 ShopEase Admin
+				Panel</p>
+
+		</div>
+
+	</div>
+
+</body>
+</html>
